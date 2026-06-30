@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zyrocart</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: rgb(245, 245, 245);
+        }
+
+
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 80px;
+            background: rgb(255, 255, 255);
+            box-shadow: 0 3px 12px rgba(0, 0, 0, .08);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo img {
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+        }
+
+        .logo h1 {
+            color: rgb(0, 0, 0);
+            font-size: 32px;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: rgb(34, 34, 34);
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: rgb(13, 110, 253);
+        }
+
+        .login {
+            background: rgb(13, 110, 253);
+            color: white;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .login:hover {
+            background: rgb(0, 73, 183);
+        }
+
+
+
+        .hero {
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 70px 80px;
+            gap: 60px;
+        }
+
+        .left h1 {
+            font-size: 65px;
+            line-height: 1.2;
+            margin-bottom: 25px;
+            color: rgb(34, 34, 34);
+        }
+
+        .future {
+            color: #0d6efd;
+        }
+
+        .left p {
+            font-size: 20px;
+            color: rgb(102, 102, 102);
+            line-height: 2.1;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 20px;
+        }
+
+        .btn1 {
+            background: rgb(13, 110, 253);
+            color: white;
+            border: none;
+            padding: 15px 35px;
+            border-radius: 10px;
+            font-size: 17px;
+
+        }
+
+        .btn1:hover {
+            background: rgb(0, 73, 183);
+        }
+
+        .btn2 {
+            background: white;
+            color: rgb(13, 110, 253);
+            border: 2px solid rgb(13, 110, 253);
+            padding: 15px 35px;
+            border-radius: 10px;
+            font-size: 17px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn2:hover {
+            background: rgb(13, 110, 253);
+            color: white;
+        }
+
+        .right {
+            display: flex;
+            justify-content: center;
+        }
+
+        .right img {
+            width: 100%;
+            max-width: 550px;
+        }
+
+        .card {
+            display: inline-block;
+            margin: 15px;
+            padding: 15px;
+            width: 350px;
+            border-radius: 10px;
+            background-color: white;
+            box-shadow: 0 5px 12px rgba(0, 0, 0, .08);
+            text-align: center;
+        }
+        .card:hover{
+              transform: translatey(-10px);
+            box-shadow: 5px 5px 20px black;
+            background-color: rgb(224, 219, 219);
+            transition: 0.2s;
+        }
+        .products{
+            margin-left: 100px;
+        }
+      
+        
+        .SHeading{
+            text-align: center;
+        }
+        .services{
+             display: flex;
+            justify-content: space-around;
+            padding: 1rem;
+            
+        }
+          .sc{
+            width: 100%;
+            max-width: 350px;
+            border: 1px solid;
+            width: 210px;
+            height: 190px;
+            padding: 1rem;
+            border-radius: 1rem;
+            box-shadow: 0px 3px 12px black;
+          
+        }
+        .sc:hover{
+            transform: translatey(-10px);
+            box-shadow: 5px 5px 20px black;
+            background-color:  rgb(252, 225, 225);;
+        }
+        .link1 {
+            color: blue;
+        }
+
+        .link2 {
+            color: rgb(55, 234, 55);
+        }
+
+        .link3 {
+            color: rgb(234, 234, 2);
+        }
+
+        .link4 {
+            color: rgb(248, 178, 189);
+        }
+        .footer {
+            background-color: rgb(242, 239, 239);
+            color: white;
+            padding: 50px 60px 20px;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 30px;
+        }
+
+        .footer-box h2 {
+            color: rgb(243, 156, 18);
+            margin-bottom: 15px;
+        }
+
+        .footer-box h3 {
+            color: rgb(243, 156, 18);
+            margin-bottom: 15px;
+        }
+
+        .footer-box p {
+            color: rgb(0, 0, 0);
+
+        }
+
+        .footer-box ul li {
+            margin: 10px 0;
+        }
+
+        .footer-box ul li a {
+            color: rgb(8, 8, 8);
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .footer-box ul li a:hover {
+            color: rgb(243, 156, 18);
+            padding-left: 8px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .social-icons a {
+            width: 45px;
+            height: 45px;
+            background: rgb(68, 68, 68);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+            text-decoration: none;
+            font-size: 22px;
+            transition: 0.4s;
+        }
+
+        .social-icons a:hover {
+            background: rgb(243, 156, 18);
+            transform: translateY(-5px);
+        }
+
+      
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUL4hJ74edbnKpI-i-zOM7evmV0O3HWFjqdQ&s">
+            <h1>Zyrocart</h1>
+        </div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Products</a>
+            <a href="#">Contact</a>
+            <a href="#">Support</a>
+
+            <button class="login">Login</button>
+        </nav>
+
+    </header>
+
+    <section class="hero">
+
+        <div class="left">
+
+            <h1>
+                Smart Shopping<br>
+                Better Living,<br>
+                <span class="future">Fasion Starts Here.</span>
+            </h1>
+
+            <p>
+                Discover premium products, unbeatable prices, and a seamless
+                shopping experience. Everything you need, all in one place.
+            </p>
+
+            <div class="buttons">
+                <button class="btn1">Get Started</button>
+                <button class="btn2">Explore Products</button>
+            </div>
+
+        </div>
+
+        <div class="right">
+            <img src="./Screenshot_2026-06-27_112316-removebg-preview.png" alt="">
+        </div>
+
+    </section>
+
+    <section class="products">
+        <div class="card">
+            <img src="https://rukminim2.flixcart.com/image/1536/1536/xif0q/t-shirt/l/p/x/m-men104-hadar-original-imahgzytvg8xmzhh.jpeg?q=90"
+                height="250px">
+            <h3>Tshirt</h3>
+            <p>$5</p>
+            <p>⭐⭐⭐⭐⭐</p>
+        </div>
+        <div class="card">
+            <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/t-shirt/l/5/z/m-64518810-try-this-resized-2-original-imahev3wmhzbwyxt.jpeg?q=70"
+                height="250px">
+            <h3>Tshirt</h3>
+            <p>$5</p>
+            <p>⭐⭐⭐⭐⭐</p>
+        </div>
+        <div class="card">
+            <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/shirt/f/s/r/xl-triple-lines-shirtzone-original-imahmkzmfmdpxthd.jpeg?q=70"
+                height="250px">
+            <h3>Tshirt</h3>
+            <p>$5</p>
+            <p>⭐⭐⭐⭐⭐</p>
+        </div>
+        <div class="card">
+            <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/t-shirt/0/k/e/xxl-u2s7kd0ztt-try-this-original-imahz6wfxauj7qed.jpeg?q=70"
+                height="250px">
+            <h3>Tshirt</h3>
+            <p>$5</p>
+            <p>⭐⭐⭐⭐⭐</p>
+        </div>
+        <div class="card">
+            <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/t-shirt/b/w/9/m-tank-pop-w1-og-teewink-original-imahk48qgku3nx2f.jpeg?q=70"
+                height="250px">
+            <h3>Tshirt</h3>
+            <p>$5</p>
+            <p>⭐⭐⭐⭐⭐</p>
+        </div>
+        <div class="card">
+            <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/shirt/a/u/4/l-sht-8008-metronaut-original-imahz9yzark4mmnu.jpeg?q=70"
+                height="250px">
+            <h3>Tshirt</h3>
+            <p>$5</p>
+            <p>⭐⭐⭐⭐⭐</p>
+        </div>
+
+        <div class="card">
+            <img src="data:image/jpeg;base64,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"
+                height="250px">
+            <h3>Tshirt</h3>
+            <p>$5</p>
+            <p>⭐⭐⭐⭐⭐</p>
+        </div>
+
+        <div class="card">
+            <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcT38JV6nrpBrf2SDB6_m3PP-0nOw50eSYID1rjHVpZMVHkhjpR7aI70kJyxrD5HIRaGydzi88R4OOX1A7i_tBNN-FOSsbgaBRXxWd7mVtF_Is3XO2SdPMNbhQ"
+                height="250px">
+            <h3>Tshirt</h3>
+            <p>$5</p>
+            <p>⭐⭐⭐⭐⭐</p>
+        </div>
+
+    </section>
+
+    <h2 class="SHeading">Our top services</h2>
+
+
+    <section>
+        <div class="services">
+
+            <div class="sc">
+                <h3>Fast & Secure Delivery</h3>
+                <p>Same-day & express delivery options for selected locations.</p>
+                <a href="#" class="link1">Learn More →</a>
+            </div>
+
+            <div class="sc">
+                <h3>Easy Returns & Refunds</h3>
+                <p>Every product is carefully selected to meet high quality standards.</p>
+                <a href="#" class="link2">Learn More →</a>
+            </div>
+
+            <div class="sc">
+                <h3>24/7 Customer Support</h3>
+                <p>Every product is carefully selected to meet high quality standards.</p>
+                <a href="#" class="link3">Learn More →</a>
+            </div>
+
+            <div class="sc">
+                <h3>Customer First Support</h3>
+                <p>Friendly support team ready to assist you anytime, anywhere.</p>
+                <a href="#" class="link4">Learn More →</a>
+            </div>
+
+        </div>
+
+       <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-box">
+                <h2>🛒Zyrocart</h2>
+                <p>
+                    Serving delicious food with fresh ingredients and excellent
+                    hospitality. Taste the difference with every bite.
+                </p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Orders</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-box">
+                <h3>Contact Us</h3>
+                <p>📍 Panipat, Haryana</p>
+                <p>📞 +91 8168192505</p>
+                <p>✉️ sachinsharma9306536522@gmail.com</p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#">🌐</a>
+                    <a href="#">📘</a>
+                    <a href="#">📷</a>
+                    <a href="#">🐦</a>
+                </div>
+            </div>
+
+        </div>
+
+    </footer>
+
+    </section>
+
+</body>
+
+</html>
